@@ -1,96 +1,47 @@
-[![Olanrewaju Toyyib's GitHub Banner](https://www.braviaprime.com/og/image.webp)](https://www.braviaprime.com)
-# 👨‍💻 Toyyib Olaitan OLANREWAJU 
-**Researcher | Systems Programmer | Prospective PhD Candidate (Targeting TUM)**
+# 👨‍💻 Toyyib Olaitan OLANREWAJU
+
+**Researcher | Systems Programmer | Prospective PhD Candidate (TUM)**
 
 [![Website](https://img.shields.io/badge/Website-braviaprime.com-blue?style=for-the-badge)](https://braviaprime.com)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=S40tjAUAAAAJ)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Olanrewaju--Toyyib-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/toyyhib/)
-[![Primary Email](https://img.shields.io/badge/Primary_Email-toyyib.olanrewaju@kwasu.edu.ng-red?style=for-the-badge&logo=gmail)](mailto:toyyib.olanrewaju@kwasu.edu.ng)
-[![Dev Email](https://img.shields.io/badge/Dev_Email-me@braviaprime.com-red?style=for-the-badge&logo=gmail)](mailto:me@braviaprime.com)
 
----
-## 🎓 Academic Profile & Research Interests
-*I am an active researcher and software engineer seeking a PhD position at the **Technical University of Munich (TUM)**. My core research bridges the gap between environmental perception, explainable machine learning (XAI), and robust system engineering. I am deeply passionate about developing **Trustworthy AI** systems, focusing on Multimodal Fusion, Computer Vision, and addressing real-world socio-technical challenges.*
+I work across research and software engineering, with interests in trustworthy and explainable AI, computer vision, and distributed computing. My research includes automated proctoring, culturally inclusive AI, medical image classification, and task scheduling in fog-cloud environments. I am interested in pursuing doctoral study at the Technical University of Munich.
 
-### 🔬 Research Focus Areas
-* **Explainable & Trustworthy AI:** Formalizing justification mechanisms for hallucinations in Generative AI; developing robust evaluation frameworks for enhanced predictive reliability.
-* **Computer Vision & Automated Systems:** AI-driven proctoring systems, real-time activity detection, and multi-scale local binary pattern-convolutional neural networks (MSLBP-CNN) for medical diagnostics.
-* **Algorithmic Bias & Inclusivity:** Quantifying algorithmic bias, addressing the "White Default" paradigm, and integrating African narratives into AI models.
-* **Distributed Computing & Optimization:** Task scheduling in Fog-Cloud computing utilizing Machine Learning and Metaheuristic approaches.
+## Research interests
 
----
-## 📝 Selected Publications
+- Explainable and trustworthy AI, including evaluation of generative AI
+- Computer vision and automated systems, including proctoring and medical diagnostics
+- Algorithmic bias and culturally inclusive AI, with attention to African narratives
+- Fog-cloud computing, task scheduling, and optimization
 
-* **An Enhanced Arithmetic Optimization Algorithm for Efficient Task Scheduling in Fog-Cloud Computing** (2026) - *Journal of Institutional Research, Big Data Analytics and Innovation*  
-  📄 https://www.braviaprime.com/academic-writings/publication/5-raji-et-al-2026.pdf
+## Selected publications
 
-* **Systematic Literature Review on Entrepreneurship Potential Prediction** (2026) - *Journal of Institutional Research, Big Data Analytics and Innovation*  
-  📄 https://www.braviaprime.com/academic-writings/publication/7-adedeji-et-al-2026.pdf
+- **An Enhanced Arithmetic Optimization Algorithm for Efficient Task Scheduling in Fog-Cloud Computing** (2026) — *Journal of Institutional Research, Big Data Analytics and Innovation* ([PDF](https://www.braviaprime.com/academic-writings/publication/5-raji-et-al-2026.pdf))
+- **Systematic Literature Review on Entrepreneurship Potential Prediction** (2026) — *Journal of Institutional Research, Big Data Analytics and Innovation* ([PDF](https://www.braviaprime.com/academic-writings/publication/7-adedeji-et-al-2026.pdf))
+- **An Enhanced Web-Based Examination System using Automated Proctoring and Background Activity Detection** (2025) — *Journal of Institutional Research, Big Data Analytics and Innovation* ([PDF](https://www.braviaprime.com/academic-writings/publication/1-toyyib-et-al-2025.pdf))
+- **Assessing The Adequacy of Artificial Intelligence Tools for African Narratives: Towards Responsible and Cultural Inclusivity** (2025) — *FUW Trends in Science & Technology Journal* ([PDF](https://www.braviaprime.com/academic-writings/publication/2-rafiu-et%20al-2025.pdf))
+- **An Improved Automated Detection Approach to Hepatitis B Virus Using Multi-Scale Local Binary Pattern-Convolutional Neural Network (MSLBP-CNN)** (2025) — *KWASU Journal of Information, Communication and Technology*
+- **Systematic Review of Task Scheduling in Fog-Cloud Computing: Machine Learning and Metaheuristic Approaches** (2025) — *Journal of Institutional Research, Big Data Analytics and Innovation* ([PDF](https://www.braviaprime.com/academic-writings/publication/3-ayuba-et-al-2025.pdf))
+- **Implementing an AI-Driven Proctoring System: Real-Time Detection of Disruptive Sounds and Unauthorized Visual Infractions** (2024) — *International Journal of Engineering Research and Development* ([PDF](https://www.braviaprime.com/academic-writings/publication/4-olanrewaju-et%20al-2024.pdf))
+- **Design and Implementation of Data Cryptography System** (2020)
 
-* **An Enhanced Web-Based Examination System using Automated Proctoring and Background Activity Detection** (2025) - *Journal of Institutional Research, Big Data Analytics and Innovation*  
-  📄 https://www.braviaprime.com/academic-writings/publication/1-toyyib-et-al-2025.pdf
+## Software and technical work
 
-* **Assessing The Adequacy of Artificial Intelligence Tools for African Narratives: Towards Responsible and Cultural Inclusivity** (2025) - *FUW Trends in Science & Technology Journal*  
-  📄 https://www.braviaprime.com/academic-writings/publication/2-rafiu-et%20al-2025.pdf
+- **Web development:** React, Next.js, Node.js, and TypeScript
+- **AI and machine learning:** multimodal fusion, uncertainty estimation, behavioral understanding, and computer vision
+- **University web administration:** Webmaster of Kwara State University (KWASU), responsible for `kwasu.edu.ng` and its web services and subdomains
+- **Portal platform:** Developing a portal platform with React, Next.js, Node.js, and TypeScript at [portal.braviaprime.com](https://portal.braviaprime.com)
+- **Research implementations:** [Master's project](http://proctorai.braviaprime.com/) and [undergraduate project](http://cryptography.braviaprime.com/)
+- **Projects and writing:** [Projects](https://braviaprime.com/projects) · [Blog](https://braviaprime.com/blog) · [Links](https://links.braviaprime.com)
 
-* **An Improved Automated Detection Approach to Hepatitis B Virus Using Multi-Scale Local Binary Pattern-Convolutional Neural Network (MSLBP-CNN)** (2025) - *KWASU Journal of Information, Communication and Technology*
+## Professional memberships
 
-* **Systematic Review of Task Scheduling in Fog-Cloud Computing: Machine Learning and Metaheuristic Approaches** (2025) - *Journal of Institutional Research, Big Data Analytics and Innovation*  
-  📄 https://www.braviaprime.com/academic-writings/publication/3-ayuba-et-al-2025.pdf
+- [Nigeria Computer Society (NCS)](https://www.ncs.org.ng)
+- [Practical Artificial Intelligence Development Foundation (PAIDEF)](https://paided.org.ng) — Member
 
-* **Implementing an AI-Driven Proctoring System: Real-Time Detection of Disruptive Sounds and Unauthorized Visual Infractions** (2024) - *International Journal of Engineering Research and Development*  
-  📄 https://www.braviaprime.com/academic-writings/publication/4-olanrewaju-et%20al-2024.pdf
+## Contact
 
-* **Design and Implementation of Data Cryptography System** (2020)
-
-### 📚 Additional Publications
-
-* **An Enhanced Arithmetic Optimization Algorithm for Efficient Task Scheduling in Fog-Cloud Computing** (2026)  
-  📄 https://www.braviaprime.com/academic-writings/publication/5-raji-et-al-2026.pdf
-
-* **Systematic Review of Task Scheduling in Fog-Cloud Computing: Machine Learning and Metaheuristic Approaches** (2026)  
-  📄 https://www.braviaprime.com/academic-writings/publication/6-ayuba-et-al-2026.pdf
-
-* **Systematic Literature Review on Entrepreneurship Potential Prediction** (2026)  
-  📄 https://www.braviaprime.com/academic-writings/publication/7-adedeji-et-al-2026.pdf
-
----
-## 🚀 Technical Expertise
-I build scalable, high-performance web applications and deploy trustworthy AI models into production environments.
-
-- 🛠️ **Core Stack:** React, Next.js, Node.js, TypeScript.
-- 🧪 **AI/ML:** Multimodal Fusion, Uncertainty Estimation, Behavioral Understanding, Computer Vision.
-- 🌐 **Web Administration:** Webmaster of **Kwara State University (KWASU)**, managing and maintaining **kwasu.edu.ng** and overseeing all web services and subdomains across the [kwasu.edu.ng](https://kwasu.edu.ng) ecosystem.
-- 🚀 **Current Project:** Leading the development of a modern **React, Next.js, Node.js, and TypeScript-based portal platform**, available at [portal.braviaprime.com](https://portal.braviaprime.com).
-- 📂 **Projects:** All of my projects are available at [braviaprime.com/projects](https://braviaprime.com/projects), including my [master's research implementation](http://proctorai.braviaprime.com/), and my [undegraduate research implementation](http://cryptography.braviaprime.com).
-- 📝 **Writing:** I regularly write articles on [one-blog.braviaprime.com](https://one-blog.braviaprime.com) and [braviaprime.com/blog](https://braviaprime.com/blog).
-- 🔗 **Links:** Explore my complete digital presence, social profiles, and contact channels at [links.braviaprime.com](https://links.braviaprime.com).
-
----
-## 🤝 Professional Memberships
-
-- <img src="https://www.ncs.org.ng/wp-content/uploads/2025/01/NCS-Logo-4.png" alt="Nigeria Computer Society (NCS)" width="20" /> **[Nigeria Computer Society (NCS)](https://www.ncs.org.ng)** – Active member of Nigeria's premier professional body for computing and information technology professionals, committed to advancing the development, standardization, and ethical practice of computing and digital innovation in Nigeria.
----
-
-## 📊 Weekly Development Breakdown
-[![wakatime](https://wakatime.com/badge/user/1778f9ac-6594-4c9f-a649-0d61da8e4244.svg)](https://wakatime.com/@1778f9ac-6594-4c9f-a649-0d61da8e4244)
-
----
-## 📬 Contact Directory
-
-**Primary Academic Contact:**
-* 📧 [toyyib.olanrewaju@kwasu.edu.ng](mailto:toyyib.olanrewaju@kwasu.edu.ng)
-
-**Professional & Development:**
-* 📧 [me@braviaprime.com](mailto:me@braviaprime.com)
-* 📧 [braviadprime@gmail.com](mailto:braviadprime@gmail.com)
-* 📧 [braviadprogrammer@gmail.com](mailto:braviadprogrammer@gmail.com)
-
-**Other Academic/Institutional Contacts:**
-* 📧 [webmaster@kwasu.edu.ng](mailto:webmaster@kwasu.edu.ng)
-* 📧 [ict4randd@kwasu.edu.ng](mailto:ict4randd@kwasu.edu.ng)
-* 📧 [continuouscomparativeresearch@gmail.com](mailto:continuouscomparativeresearch@gmail.com)
-
-**Personal:**
-* 📧 [olarewajutoyyib@gmail.com](mailto:olarewajutoyyib@gmail.com)
-* 📧 [toyyibadebimpe@gmail.com](mailto:toyyibadebimpe@gmail.com)
+- Academic: [toyyib.olanrewaju@kwasu.edu.ng](mailto:toyyib.olanrewaju@kwasu.edu.ng)
+- Professional: [me@braviaprime.com](mailto:me@braviaprime.com)
+- [LinkedIn](https://linkedin.com/in/toyyhib/) · [Website](https://braviaprime.com) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=S40tjAUAAAAJ)
